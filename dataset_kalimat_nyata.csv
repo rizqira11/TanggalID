@@ -1,0 +1,121 @@
+id,category,granularity,text,expected
+KAL-001,S1_Berita_Resmi,datetime,"Rapat koordinasi dijadwalkan pada Jumat, 5 Desember 2025 pukul 14.30 WIB di Surabaya.",2025-12-05 14:30
+KAL-002,S1_Berita_Resmi,datetime,"Pengumuman hasil seleksi akan dirilis pada Jum'at, 12 Nopember 2025 pukul 09.00 WIB.",2025-11-12 09:00
+KAL-003,S1_Berita_Resmi,date,Upacara peringatan kemerdekaan berlangsung pada 17 Agustus 2026 di lapangan utama.,2026-08-17
+KAL-004,S1_Berita_Resmi,date,Pendaftaran gelombang pertama ditutup pada tanggal 20 Pebruari 2026.,2026-02-20
+KAL-005,S1_Berita_Resmi,datetime,Gempa bermagnitudo sedang tercatat pada 10 Januari 2026 pukul 08.15 WITA.,2026-01-10 08:15
+KAL-006,S1_Berita_Resmi,datetime,"Sidang terbuka promosi doktor diselenggarakan pada Senin, 12 Oktober 2026 pukul 13.00 WIB.",2026-10-12 13:00
+KAL-007,S1_Berita_Resmi,datetime,Pemadaman listrik bergilir dimulai besok pukul 09.30 WIB di wilayah selatan.,2026-12-26 09:30
+KAL-008,S1_Berita_Resmi,datetime,Batas akhir unggah laporan kemajuan adalah lusa pukul 17.00 WIB.,2026-12-27 17:00
+KAL-009,S1_Berita_Resmi,date,Kegiatan kuliah umum telah dilaksanakan 3 hari yang lalu di aula kampus.,2026-12-22
+KAL-010,S1_Berita_Resmi,date,Tim pemeriksa akan mengunjungi lokasi 2 minggu lagi sesuai surat tugas.,2027-01-08
+KAL-011,S1_Berita_Resmi,date,Laporan keuangan triwulan diserahkan paling lambat 31/03/2026 kepada bendahara.,2026-03-31
+KAL-012,S1_Berita_Resmi,date,Dokumen kontrak ditandatangani pada 05/12/2025 oleh kedua belah pihak.,2025-12-05
+KAL-013,S1_Berita_Resmi,datetime,Penerbangan menuju Jayapura dijadwalkan mendarat pada 15 Maret 2026 pukul 16.45 WIT.,2026-03-15 16:45
+KAL-014,S1_Berita_Resmi,date,Surat edaran tersebut mulai berlaku sejak kemarin di seluruh unit kerja.,2026-12-24
+KAL-015,S1_Berita_Resmi,date,Kunjungan industri direncanakan berlangsung bulan depan di kawasan Gresik.,2027-01-25
+KAL-016,S1_Berita_Resmi,date,Evaluasi kurikulum terakhir dilakukan tahun lalu bersama perwakilan alumni.,2025-12-25
+KAL-017,S1_Berita_Resmi,date,Pelatihan keamanan informasi dibuka kembali pada 14 Agt 2026 untuk umum.,2026-08-14
+KAL-018,S1_Berita_Resmi,date,"Workshop penulisan artikel ilmiah digelar pada Ahad, 16 Agustus 2026.",2026-08-16
+KAL-019,S1_Berita_Resmi,date,Hasil audit internal telah disampaikan kemarin lusa kepada pimpinan.,2026-12-23
+KAL-020,S1_Berita_Resmi,datetime,Konferensi pers akan dimulai hari ini pukul 14.00 WIB di ruang media.,2026-12-25 14:00
+KAL-021,S1_Berita_Resmi,date,Masa sanggah dibuka selama empat hari dan berakhir 4 hari lagi.,2026-12-29
+KAL-022,S1_Berita_Resmi,date,Peresmian gedung laboratorium baru dijadwalkan pada 28 Oktober 2026.,2026-10-28
+KAL-023,S1_Berita_Resmi,datetime,Sistem informasi akademik mengalami pemeliharaan pada 20 Mei 2026 pukul 22.00 WIB.,2026-05-20 22:00
+KAL-024,S1_Berita_Resmi,date,Pengiriman logistik tahap kedua tiba 5 hari yang lalu di pelabuhan.,2026-12-20
+KAL-025,S1_Berita_Resmi,date,Pameran inovasi mahasiswa akan dibuka pada tgl 18 Sept 2026 di gedung serbaguna.,2026-09-18
+KAL-026,S1_Berita_Resmi,datetime,Siaran langsung debat publik tayang pada 9 November 2026 pukul 19.30 WIB.,2026-11-09 19:30
+KAL-027,S1_Berita_Resmi,date,Kebijakan tarif baru berlaku efektif mulai 01/04/2026 di seluruh gerai.,2026-04-01
+KAL-028,S1_Berita_Resmi,date,Seminar nasional sistem informasi digelar pada 12 Des. 2025 di Surabaya.,2025-12-12
+KAL-029,S1_Berita_Resmi,datetime,Rapat senat universitas dimulai besok pukul 10.30 WIB secara luring.,2026-12-26 10:30
+KAL-030,S1_Berita_Resmi,date,Pengumuman penerima hibah penelitian diterbitkan minggu depan melalui portal resmi.,2027-01-01
+KAL-031,S1_Berita_Resmi,date,Data sensus lapangan mulai dikumpulkan dua minggu yang lalu oleh petugas.,2026-12-11
+KAL-032,S1_Berita_Resmi,datetime,Peluncuran satelit komunikasi dijadwalkan pada 3 Juni 2026 pukul 06.20 WITA.,2026-06-03 06:20
+KAL-033,S1_Berita_Resmi,date,Batas pengisian kuesioner mahasiswa adalah 25-11-2026 melalui aplikasi kampus.,2026-11-25
+KAL-034,S1_Berita_Resmi,date,Rapat evaluasi semester berlangsung tiga hari yang lalu di ruang rapat utama.,2026-12-22
+KAL-035,S1_Berita_Resmi,datetime,Ujian akhir semester dimulai pada 15 Desember 2026 pukul 07.30 WIB.,2026-12-15 07:30
+KAL-036,S1_Berita_Resmi,date,Pengambilan ijazah dilayani mulai 7 Jan 2026 pada jam kerja.,2026-01-07
+KAL-037,S1_Berita_Resmi,date,Festival budaya daerah ditutup pada 22 Ags 2026 malam.,2026-08-22
+KAL-038,S1_Berita_Resmi,datetime,Lokakarya pengabdian masyarakat dimulai pada 19 April 2026 pukul 08.45 WIB.,2026-04-19 08:45
+KAL-039,S1_Berita_Resmi,date,Verifikasi berkas beasiswa selesai seminggu yang lalu tanpa kendala.,2026-12-18
+KAL-040,S1_Berita_Resmi,date,Rencana strategis baru akan diterapkan tahun depan di semua fakultas.,2027-12-25
+KAL-041,S1_Berita_Resmi,datetime,Pembukaan pendaftaran daring dimulai pada 10 Juli 2026 pukul 00.00 WIB.,2026-07-10 00:00
+KAL-042,S1_Berita_Resmi,date,Kantor layanan terpadu tutup sementara pada 29 Maret 2026 karena hari libur.,2026-03-29
+KAL-043,S1_Berita_Resmi,datetime,Penutupan lelang pengadaan barang ditetapkan pada 14 Februari 2026 pukul 15.00 WIT.,2026-02-14 15:00
+KAL-044,S1_Berita_Resmi,date,Pelaporan pajak tahunan berakhir pada 31 Maret 2026 bagi wajib pajak orang pribadi.,2026-03-31
+KAL-045,S1_Berita_Resmi,date,Pengumuman juara lomba karya tulis disampaikan dua hari lagi di situs panitia.,2026-12-27
+KAL-046,S1_Berita_Resmi,datetime,Sesi tanya jawab dengan narasumber berlangsung kemarin pukul 15.15 WIB.,2026-12-24 15:15
+KAL-047,S1_Berita_Resmi,date,Rapat pleno penetapan anggaran diselenggarakan pada 08/09/2026 di gedung rektorat.,2026-09-08
+KAL-048,S1_Berita_Resmi,date,Pembaruan aplikasi versi terbaru dirilis sebulan yang lalu kepada pengguna.,2026-11-25
+KAL-049,S1_Berita_Resmi,datetime,Simulasi tanggap darurat gedung digelar pada 6 Oktober 2026 pukul 09.00 WIB.,2026-10-06 09:00
+KAL-050,S1_Berita_Resmi,date,Penandatanganan nota kesepahaman dijadwalkan pada 3 Nop 2026 di Jakarta.,2026-11-03
+KAL-051,S2_Chat_Percakapan,datetime,"Pak, bsk jam setengah delapan pagi jadi bimbingan di ruang dosen?",2026-12-26 07:30
+KAL-052,S2_Chat_Percakapan,date,"Maaf baru balas, kmrn lusa saya masih di luar kota.",2026-12-23
+KAL-053,S2_Chat_Percakapan,datetime,Nanti kita ketemu bsk jam 7 mlm ya di dekat kantin.,2026-12-26 19:00
+KAL-054,S2_Chat_Percakapan,datetime,Tolong kirim revisinya besok jam 4 sore sebelum saya pulang.,2026-12-26 16:00
+KAL-055,S2_Chat_Percakapan,datetime,Kelas pengganti dimulai bsk jam 9 pg di ruang 302.,2026-12-26 09:00
+KAL-056,S2_Chat_Percakapan,datetime,Yuk rapat kelompok besok jam setengah sembilan malam lewat zoom.,2026-12-26 20:30
+KAL-057,S2_Chat_Percakapan,datetime,Saya sudah kirim berkasnya kmrn jam 8 mlm lewat email.,2026-12-24 20:00
+KAL-058,S2_Chat_Percakapan,date,"Deadline tugasnya masih 2 hr lagi kok, santai saja.",2026-12-27
+KAL-059,S2_Chat_Percakapan,date,Nilai kuis sudah saya bagikan 3 hr lalu di grup kelas.,2026-12-22
+KAL-060,S2_Chat_Percakapan,date,Kita mulai praktikum mgg depan ya teman-teman.,2027-01-01
+KAL-061,S2_Chat_Percakapan,datetime,Bisa ketemu bsk jam 2 siang di perpustakaan?,2026-12-26 14:00
+KAL-062,S2_Chat_Percakapan,datetime,Acara buka bersama mulai besok jam setengah enam sore.,2026-12-26 17:30
+KAL-063,S2_Chat_Percakapan,datetime,Jangan lupa bsk jam 10 ada presentasi proyek.,2026-12-26 10:00
+KAL-064,S2_Chat_Percakapan,datetime,Kereta berangkat besok jam 8 kurang 15 pagi dari Gubeng.,2026-12-26 07:45
+KAL-065,S2_Chat_Percakapan,datetime,Saya sampai kampus besok jam 8 lewat 20 pagi ya.,2026-12-26 08:20
+KAL-066,S2_Chat_Percakapan,datetime,Rapat singkat kita mulai lusa jam 9 pagi ya.,2026-12-27 09:00
+KAL-067,S2_Chat_Percakapan,date,Kabarnya pengumuman magang keluar 2 mgg lagi.,2027-01-08
+KAL-068,S2_Chat_Percakapan,date,Saya baru pindah kos 1 bln lalu dekat kampus.,2026-11-25
+KAL-069,S2_Chat_Percakapan,date,"Cek lagi jadwalnya, tgl 5 des 25 kemarin kan libur.",2025-12-05
+KAL-070,S2_Chat_Percakapan,datetime,Bsk jam 14.30 tolong bawa laptop masing-masing.,2026-12-26 14:30
+KAL-071,S2_Chat_Percakapan,datetime,Makan siang bareng yuk bsk jam 12 siang.,2026-12-26 12:00
+KAL-072,S2_Chat_Percakapan,datetime,Bsk stgh 8 pagi saya sudah tunggu di lobi.,2026-12-26 07:30
+KAL-073,S2_Chat_Percakapan,datetime,Diskusi lanjut besok jam setengah dua siang saja ya.,2026-12-26 13:30
+KAL-074,S2_Chat_Percakapan,datetime,Saya baru selesai ngajar besok jam 5 sore.,2026-12-26 17:00
+KAL-075,S2_Chat_Percakapan,datetime,Tolong ingatkan saya bsk jam 3 sr untuk kirim nilai.,2026-12-26 15:00
+KAL-076,S2_Chat_Percakapan,date,Barang sudah dikirim kmrn pakai kurir reguler.,2026-12-24
+KAL-077,S2_Chat_Percakapan,date,Hr ini saya WFH dulu ya karena kurang enak badan.,2026-12-25
+KAL-078,S2_Chat_Percakapan,date,Bsk saya ada jadwal uji sidang mahasiswa.,2026-12-26
+KAL-079,S2_Chat_Percakapan,datetime,Kita kumpul lusa pukul 13.00 di lab jaringan.,2026-12-27 13:00
+KAL-080,S2_Chat_Percakapan,datetime,"Server bakal restart setengah jam lagi, simpan kerjaan dulu.",2026-12-25 10:30
+KAL-081,S2_Chat_Percakapan,datetime,Tadi listrik mati setengah jam yang lalu di kosan.,2026-12-25 09:30
+KAL-082,S2_Chat_Percakapan,datetime,Saya berangkat dua jam lagi dari rumah.,2026-12-25 12:00
+KAL-083,S2_Chat_Percakapan,datetime,Notifikasinya baru masuk 3 jam yang lalu di HP saya.,2026-12-25 07:00
+KAL-084,S2_Chat_Percakapan,date,Kalau tidak salah acaranya tgl 17 agt 26 nanti.,2026-08-17
+KAL-085,S2_Chat_Percakapan,datetime,"Jangan telat, besok jam setengah tujuh pagi bus berangkat.",2026-12-26 06:30
+KAL-086,S2_Chat_Percakapan,datetime,"Bsk jam setengah 4 sore saya kosong, bisa konsultasi.",2026-12-26 15:30
+KAL-087,S2_Chat_Percakapan,datetime,Kemarin jam 3 sore hujan deras sekali di Surabaya.,2026-12-24 15:00
+KAL-088,S2_Chat_Percakapan,date,InsyaAllah bln depan kita mulai ambil data lapangan.,2027-01-25
+KAL-089,S2_Chat_Percakapan,date,File itu sudah saya unggah 1 mgg lalu di folder bersama.,2026-12-18
+KAL-090,S2_Chat_Percakapan,datetime,Besok jam 11 siang saya ada rapat jurusan.,2026-12-26 11:00
+KAL-091,S2_Chat_Percakapan,datetime,Kita lanjut diskusi besok jam 8 malam saja ya.,2026-12-26 20:00
+KAL-092,S2_Chat_Percakapan,datetime,Bsk jam 6 pg kita lari bareng di taman.,2026-12-26 06:00
+KAL-093,S2_Chat_Percakapan,date,Pembayaran terakhir tgl 10 nop 2025 ya.,2025-11-10
+KAL-094,S2_Chat_Percakapan,date,Katanya libur panjang mulai 5 hari lagi.,2026-12-30
+KAL-095,S2_Chat_Percakapan,date,Kami sudah daftar tiga hari yang lalu lewat web.,2026-12-22
+KAL-096,S2_Chat_Percakapan,datetime,Boleh minta tolong cek besok jam 10 kurang 10 pagi?,2026-12-26 09:50
+KAL-097,S2_Chat_Percakapan,datetime,Kuliah daring dimulai besok jam 1 lewat 15 siang.,2026-12-26 13:15
+KAL-098,S2_Chat_Percakapan,date,Laporan akhir dikumpulkan 1 thn lalu waktu akreditasi.,2025-12-25
+KAL-099,S2_Chat_Percakapan,datetime,Cek tgl 5 des 2025 jam 14.30 di log server ya.,2025-12-05 14:30
+KAL-100,S2_Chat_Percakapan,datetime,"Oke deal, bsk jam setengah sepuluh pagi kita mulai.",2026-12-26 09:30
+KAL-101,S3_Kontrol_Negatif,none,Saya membeli tiga buku catatan dan dua pulpen di koperasi kampus.,
+KAL-102,S3_Kontrol_Negatif,none,Harga kopi susu gula aren di kantin sekarang dua puluh ribu rupiah.,
+KAL-103,S3_Kontrol_Negatif,none,"Nilai rata-rata ujian tengah semester kelas ini mencapai 84,5.",
+KAL-104,S3_Kontrol_Negatif,none,Kantor baru berada di Jalan Ketintang nomor 156 Surabaya.,
+KAL-105,S3_Kontrol_Negatif,none,Sisa baterai laptop tinggal 42 persen lagi sebelum habis.,
+KAL-106,S3_Kontrol_Negatif,none,Tolong siapkan daftar hadir mahasiswa untuk kelas Sistem Operasi.,
+KAL-107,S3_Kontrol_Negatif,none,Koneksi jaringan laboratorium komputer berjalan sangat stabil.,
+KAL-108,S3_Kontrol_Negatif,none,Sebanyak 15 peserta telah mengisi formulir evaluasi kegiatan.,
+KAL-109,S3_Kontrol_Negatif,none,Ukuran berkas laporan terlalu besar sehingga perlu dikompres dulu.,
+KAL-110,S3_Kontrol_Negatif,none,Kode program sudah diperbarui dan seluruh pengujian unit berhasil.,
+KAL-111,S3_Kontrol_Negatif,none,Ruang kelas terletak di lantai 3 gedung utama sebelah timur.,
+KAL-112,S3_Kontrol_Negatif,none,Mahasiswa diminta membawa kartu identitas saat memasuki ruangan.,
+KAL-113,S3_Kontrol_Negatif,none,Perangkat sensor mengirim data setiap detik melalui koneksi Bluetooth.,
+KAL-114,S3_Kontrol_Negatif,none,"Total berat paket kiriman sekitar 2,5 kilogram beserta kardus.",
+KAL-115,S3_Kontrol_Negatif,none,Hasil pengukuran suhu ruangan berada di kisaran 24 derajat Celsius.,
+KAL-116,S3_Kontrol_Negatif,none,Diskusi kelompok berjalan lancar tanpa kendala teknis berarti.,
+KAL-117,S3_Kontrol_Negatif,none,Silakan periksa kembali ejaan dan tata bahasa pada bagian abstrak.,
+KAL-118,S3_Kontrol_Negatif,none,Kapasitas penyimpanan cakram masih tersisa 120 gigabita.,
+KAL-119,S3_Kontrol_Negatif,none,Dosen pembimbing memberikan beberapa catatan perbaikan metodologi.,
+KAL-120,S3_Kontrol_Negatif,none,Penggunaan memori aplikasi menurun drastis setelah optimasi kueri.,

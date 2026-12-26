@@ -1,0 +1,13 @@
+{
+  "name": "js_eval",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "any-date-parser": "2.2.4",
+    "chrono-node": "2.10.3"
+  }
+}

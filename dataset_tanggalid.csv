@@ -1,0 +1,241 @@
+id,category,granularity,text,expected,note
+TID-001,C1_Tanggal_Baku,date,17 Agustus 1945,1945-08-17,tanggal baku
+TID-002,C1_Tanggal_Baku,date,21 Maret 2015,2015-03-21,tanggal baku
+TID-003,C1_Tanggal_Baku,date,1 Januari 2026,2026-01-01,tanggal baku
+TID-004,C1_Tanggal_Baku,date,28 Februari 2025,2025-02-28,tanggal baku
+TID-005,C1_Tanggal_Baku,date,29 Februari 2024,2024-02-29,tahun kabisat
+TID-006,C1_Tanggal_Baku,date,10 April 2026,2026-04-10,tanggal baku
+TID-007,C1_Tanggal_Baku,date,2 Mei 2026,2026-05-02,tanggal baku
+TID-008,C1_Tanggal_Baku,date,15 Juni 2025,2025-06-15,tanggal baku
+TID-009,C1_Tanggal_Baku,date,23 Juli 2025,2025-07-23,tanggal baku
+TID-010,C1_Tanggal_Baku,date,9 September 2026,2026-09-09,tanggal baku
+TID-011,C1_Tanggal_Baku,date,28 Oktober 2025,2025-10-28,tanggal baku
+TID-012,C1_Tanggal_Baku,date,10 November 2025,2025-11-10,tanggal baku
+TID-013,C1_Tanggal_Baku,date,25 Desember 2026,2026-12-25,tanggal baku
+TID-014,C1_Tanggal_Baku,date,01 Januari 2026,2026-01-01,nol di depan
+TID-015,C1_Tanggal_Baku,date,05 Mei 2025,2025-05-05,nol di depan
+TID-016,C1_Tanggal_Baku,date,"Jumat, 5 Desember 2025",2025-12-05,dengan nama hari
+TID-017,C1_Tanggal_Baku,date,"Senin, 12 Oktober 2026",2026-10-12,dengan nama hari
+TID-018,C1_Tanggal_Baku,date,"Selasa, 17 Maret 2026",2026-03-17,dengan nama hari
+TID-019,C1_Tanggal_Baku,date,"Rabu, 14 Januari 2026",2026-01-14,dengan nama hari
+TID-020,C1_Tanggal_Baku,date,"Kamis, 19 November 2026",2026-11-19,dengan nama hari
+TID-021,C1_Tanggal_Baku,date,"Sabtu, 20 Juni 2026",2026-06-20,dengan nama hari
+TID-022,C1_Tanggal_Baku,date,"Minggu, 16 Agustus 2026",2026-08-16,dengan nama hari
+TID-023,C1_Tanggal_Baku,date,5 Jan 2025,2025-01-05,singkatan bulan
+TID-024,C1_Tanggal_Baku,date,12 Feb 2025,2025-02-12,singkatan bulan
+TID-025,C1_Tanggal_Baku,date,18 Mar 2026,2026-03-18,singkatan bulan
+TID-026,C1_Tanggal_Baku,date,7 Apr 2026,2026-04-07,singkatan bulan
+TID-027,C1_Tanggal_Baku,date,5 Agt 2025,2025-08-05,singkatan bulan
+TID-028,C1_Tanggal_Baku,date,14 Okt 2026,2026-10-14,singkatan bulan
+TID-029,C1_Tanggal_Baku,date,20 Nov 2025,2025-11-20,singkatan bulan
+TID-030,C1_Tanggal_Baku,date,5 Des 2025,2025-12-05,singkatan bulan
+TID-031,C2_Ejaan_dan_Variasi,date,5 Pebruari 2025,2025-02-05,ejaan tidak baku
+TID-032,C2_Ejaan_dan_Variasi,date,14 Pebruari 2026,2026-02-14,ejaan tidak baku
+TID-033,C2_Ejaan_dan_Variasi,date,5 Nopember 2025,2025-11-05,ejaan tidak baku
+TID-034,C2_Ejaan_dan_Variasi,date,10 Nopember 1945,1945-11-10,ejaan tidak baku
+TID-035,C2_Ejaan_dan_Variasi,date,"Jum'at, 5 Desember 2025",2025-12-05,apostrof Jumat
+TID-036,C2_Ejaan_dan_Variasi,date,"Jum’at, 5 Desember 2025",2025-12-05,apostrof lengkung
+TID-037,C2_Ejaan_dan_Variasi,date,"Ahad, 16 Agustus 2026",2026-08-16,sinonim Minggu
+TID-038,C2_Ejaan_dan_Variasi,date,5 Ags 2025,2025-08-05,singkatan Ags
+TID-039,C2_Ejaan_dan_Variasi,date,17 Agu 2025,2025-08-17,singkatan Agu
+TID-040,C2_Ejaan_dan_Variasi,date,5 Agust 2025,2025-08-05,singkatan Agust
+TID-041,C2_Ejaan_dan_Variasi,date,12 Sept 2025,2025-09-12,singkatan Sept
+TID-042,C2_Ejaan_dan_Variasi,date,3 Nop 2025,2025-11-03,singkatan Nop
+TID-043,C2_Ejaan_dan_Variasi,date,20 Peb 2026,2026-02-20,singkatan Peb
+TID-044,C2_Ejaan_dan_Variasi,date,15 Djanuari 1950,1950-01-15,ejaan lama
+TID-045,C2_Ejaan_dan_Variasi,date,20 Djuni 1955,1955-06-20,ejaan lama
+TID-046,C2_Ejaan_dan_Variasi,date,10 Djuli 1960,1960-07-10,ejaan lama
+TID-047,C2_Ejaan_dan_Variasi,date,tanggal 15 Maret 2026,2026-03-15,awalan tanggal
+TID-048,C2_Ejaan_dan_Variasi,date,Tanggal 20 Mei 2025,2025-05-20,awalan Tanggal
+TID-049,C2_Ejaan_dan_Variasi,date,tgl 15 Maret 2026,2026-03-15,awalan tgl
+TID-050,C2_Ejaan_dan_Variasi,date,Tgl. 15 Maret 2026,2026-03-15,awalan Tgl.
+TID-051,C2_Ejaan_dan_Variasi,date,15 MARET 2026,2026-03-15,huruf kapital
+TID-052,C2_Ejaan_dan_Variasi,date,15 maret 2026,2026-03-15,huruf kecil
+TID-053,C2_Ejaan_dan_Variasi,date,17 AGUSTUS 1945,1945-08-17,huruf kapital
+TID-054,C2_Ejaan_dan_Variasi,date,5 desember 2025,2025-12-05,huruf kecil
+TID-055,C2_Ejaan_dan_Variasi,date,Jumat 5 Desember 2025,2025-12-05,tanpa koma hari
+TID-056,C2_Ejaan_dan_Variasi,date,Senin 12 Oktober 2026,2026-10-12,tanpa koma hari
+TID-057,C2_Ejaan_dan_Variasi,date,5-Des-2025,2025-12-05,tanda hubung
+TID-058,C2_Ejaan_dan_Variasi,date,17-Agt-2025,2025-08-17,tanda hubung
+TID-059,C2_Ejaan_dan_Variasi,date,12 Okt. 2026,2026-10-12,titik setelah singkatan
+TID-060,C2_Ejaan_dan_Variasi,date,5 Des. 2025,2025-12-05,titik setelah singkatan
+TID-061,C3_Format_Numerik_DMY,date,25/12/2025,2025-12-25,DMY tidak ambigu
+TID-062,C3_Format_Numerik_DMY,date,31/01/2026,2026-01-31,DMY tidak ambigu
+TID-063,C3_Format_Numerik_DMY,date,17/08/1945,1945-08-17,DMY tidak ambigu
+TID-064,C3_Format_Numerik_DMY,date,28/02/2025,2025-02-28,DMY tidak ambigu
+TID-065,C3_Format_Numerik_DMY,date,19/05/2026,2026-05-19,DMY tidak ambigu
+TID-066,C3_Format_Numerik_DMY,date,25-12-2025,2025-12-25,DMY strip tidak ambigu
+TID-067,C3_Format_Numerik_DMY,date,31-03-2026,2026-03-31,DMY strip tidak ambigu
+TID-068,C3_Format_Numerik_DMY,date,15-09-2025,2025-09-15,DMY strip tidak ambigu
+TID-069,C3_Format_Numerik_DMY,date,22-11-2026,2026-11-22,DMY strip tidak ambigu
+TID-070,C3_Format_Numerik_DMY,date,14-07-2025,2025-07-14,DMY strip tidak ambigu
+TID-071,C3_Format_Numerik_DMY,date,25.12.2025,2025-12-25,DMY titik tidak ambigu
+TID-072,C3_Format_Numerik_DMY,date,17.08.2026,2026-08-17,DMY titik tidak ambigu
+TID-073,C3_Format_Numerik_DMY,date,30.04.2025,2025-04-30,DMY titik tidak ambigu
+TID-074,C3_Format_Numerik_DMY,date,21/03/25,2025-03-21,DMY 2-digit tahun
+TID-075,C3_Format_Numerik_DMY,date,18-06-26,2026-06-18,DMY 2-digit tahun
+TID-076,C3_Format_Numerik_DMY,date,05/12/2025,2025-12-05,DMY rawan MDY
+TID-077,C3_Format_Numerik_DMY,date,03/07/2026,2026-07-03,DMY rawan MDY
+TID-078,C3_Format_Numerik_DMY,date,01/04/2025,2025-04-01,DMY rawan MDY
+TID-079,C3_Format_Numerik_DMY,date,02/09/2026,2026-09-02,DMY rawan MDY
+TID-080,C3_Format_Numerik_DMY,date,08/11/2025,2025-11-08,DMY rawan MDY
+TID-081,C3_Format_Numerik_DMY,date,10/02/2026,2026-02-10,DMY rawan MDY
+TID-082,C3_Format_Numerik_DMY,date,11/06/2025,2025-06-11,DMY rawan MDY
+TID-083,C3_Format_Numerik_DMY,date,12/01/2026,2026-01-12,DMY rawan MDY
+TID-084,C3_Format_Numerik_DMY,date,04-10-2025,2025-10-04,DMY strip rawan MDY
+TID-085,C3_Format_Numerik_DMY,date,06-08-2026,2026-08-06,DMY strip rawan MDY
+TID-086,C3_Format_Numerik_DMY,date,07-03-2025,2025-03-07,DMY strip rawan MDY
+TID-087,C3_Format_Numerik_DMY,date,09-05-2026,2026-05-09,DMY strip rawan MDY
+TID-088,C3_Format_Numerik_DMY,date,05.12.2025,2025-12-05,DMY titik rawan MDY
+TID-089,C3_Format_Numerik_DMY,date,03.08.2026,2026-08-03,DMY titik rawan MDY
+TID-090,C3_Format_Numerik_DMY,date,05/12/25,2025-12-05,DMY 2-digit rawan MDY
+TID-091,C4_Relatif_Lokal,date,hari ini,2026-12-25,relatif hari
+TID-092,C4_Relatif_Lokal,date,kemarin,2026-12-24,relatif hari
+TID-093,C4_Relatif_Lokal,date,besok,2026-12-26,relatif hari
+TID-094,C4_Relatif_Lokal,date,lusa,2026-12-27,relatif lokal lusa
+TID-095,C4_Relatif_Lokal,date,kemarin lusa,2026-12-23,relatif lokal kemarin lusa
+TID-096,C4_Relatif_Lokal,date,esok,2026-12-26,sinonim besok
+TID-097,C4_Relatif_Lokal,date,esok hari,2026-12-26,sinonim besok
+TID-098,C4_Relatif_Lokal,date,3 hari yang lalu,2026-12-22,relatif angka lalu
+TID-099,C4_Relatif_Lokal,date,3 hari lalu,2026-12-22,relatif angka lalu
+TID-100,C4_Relatif_Lokal,date,5 hari yang lalu,2026-12-20,relatif angka lalu
+TID-101,C4_Relatif_Lokal,date,10 hari yang lalu,2026-12-15,relatif angka lalu
+TID-102,C4_Relatif_Lokal,date,3 hari lagi,2026-12-28,relatif angka lagi
+TID-103,C4_Relatif_Lokal,date,5 hari lagi,2026-12-30,relatif angka lagi
+TID-104,C4_Relatif_Lokal,date,2 hari ke depan,2026-12-27,relatif ke depan
+TID-105,C4_Relatif_Lokal,date,4 hari mendatang,2026-12-29,relatif mendatang
+TID-106,C4_Relatif_Lokal,date,1 minggu yang lalu,2026-12-18,relatif minggu lalu
+TID-107,C4_Relatif_Lokal,date,2 minggu yang lalu,2026-12-11,relatif minggu lalu
+TID-108,C4_Relatif_Lokal,date,2 minggu lagi,2027-01-08,relatif minggu lagi
+TID-109,C4_Relatif_Lokal,date,3 minggu ke depan,2027-01-15,relatif minggu depan
+TID-110,C4_Relatif_Lokal,date,minggu lalu,2026-12-18,minggu lalu
+TID-111,C4_Relatif_Lokal,date,minggu depan,2027-01-01,minggu depan
+TID-112,C4_Relatif_Lokal,date,bulan lalu,2026-11-25,bulan lalu
+TID-113,C4_Relatif_Lokal,date,bulan depan,2027-01-25,bulan depan
+TID-114,C4_Relatif_Lokal,date,2 bulan yang lalu,2026-10-25,relatif bulan lalu
+TID-115,C4_Relatif_Lokal,date,2 bulan lagi,2027-02-25,relatif bulan lagi
+TID-116,C4_Relatif_Lokal,date,tahun lalu,2025-12-25,tahun lalu
+TID-117,C4_Relatif_Lokal,date,tahun depan,2027-12-25,tahun depan
+TID-118,C4_Relatif_Lokal,datetime,3 jam yang lalu,2026-12-25 07:00,relatif jam lalu
+TID-119,C4_Relatif_Lokal,datetime,2 jam lagi,2026-12-25 12:00,relatif jam lagi
+TID-120,C4_Relatif_Lokal,datetime,30 menit yang lalu,2026-12-25 09:30,relatif menit lalu
+TID-121,C5_Angka_Terbilang,date,satu hari yang lalu,2026-12-24,terbilang hari
+TID-122,C5_Angka_Terbilang,date,sehari yang lalu,2026-12-24,awalan se-
+TID-123,C5_Angka_Terbilang,date,dua hari yang lalu,2026-12-23,terbilang hari
+TID-124,C5_Angka_Terbilang,date,tiga hari yang lalu,2026-12-22,terbilang hari
+TID-125,C5_Angka_Terbilang,date,empat hari lalu,2026-12-21,terbilang hari
+TID-126,C5_Angka_Terbilang,date,lima hari yang lalu,2026-12-20,terbilang hari
+TID-127,C5_Angka_Terbilang,date,tujuh hari yang lalu,2026-12-18,terbilang hari
+TID-128,C5_Angka_Terbilang,date,sepuluh hari yang lalu,2026-12-15,terbilang hari
+TID-129,C5_Angka_Terbilang,date,dua hari lagi,2026-12-27,terbilang lagi
+TID-130,C5_Angka_Terbilang,date,tiga hari lagi,2026-12-28,terbilang lagi
+TID-131,C5_Angka_Terbilang,date,lima hari lagi,2026-12-30,terbilang lagi
+TID-132,C5_Angka_Terbilang,date,sehari lagi,2026-12-26,awalan se- lagi
+TID-133,C5_Angka_Terbilang,date,seminggu yang lalu,2026-12-18,awalan se- minggu
+TID-134,C5_Angka_Terbilang,date,seminggu lagi,2027-01-01,awalan se- minggu
+TID-135,C5_Angka_Terbilang,date,dua minggu yang lalu,2026-12-11,terbilang minggu
+TID-136,C5_Angka_Terbilang,date,dua minggu lagi,2027-01-08,terbilang minggu
+TID-137,C5_Angka_Terbilang,date,tiga minggu lagi,2027-01-15,terbilang minggu
+TID-138,C5_Angka_Terbilang,date,sebulan yang lalu,2026-11-25,awalan se- bulan
+TID-139,C5_Angka_Terbilang,date,sebulan lagi,2027-01-25,awalan se- bulan
+TID-140,C5_Angka_Terbilang,date,dua bulan yang lalu,2026-10-25,terbilang bulan
+TID-141,C5_Angka_Terbilang,date,tiga bulan lagi,2027-03-25,terbilang bulan
+TID-142,C5_Angka_Terbilang,date,setahun yang lalu,2025-12-25,awalan se- tahun
+TID-143,C5_Angka_Terbilang,date,setahun lagi,2027-12-25,awalan se- tahun
+TID-144,C5_Angka_Terbilang,date,dua tahun yang lalu,2024-12-25,terbilang tahun
+TID-145,C5_Angka_Terbilang,datetime,sejam yang lalu,2026-12-25 09:00,awalan se- jam
+TID-146,C5_Angka_Terbilang,datetime,sejam lagi,2026-12-25 11:00,awalan se- jam
+TID-147,C5_Angka_Terbilang,datetime,dua jam yang lalu,2026-12-25 08:00,terbilang jam
+TID-148,C5_Angka_Terbilang,datetime,tiga jam lagi,2026-12-25 13:00,terbilang jam
+TID-149,C5_Angka_Terbilang,datetime,setengah jam yang lalu,2026-12-25 09:30,pecahan setengah jam
+TID-150,C5_Angka_Terbilang,datetime,setengah jam lagi,2026-12-25 10:30,pecahan setengah jam
+TID-151,C6_Jam_dan_Bagian_Hari,datetime,5 Desember 2025 pukul 14.30,2025-12-05 14:30,pukul titik
+TID-152,C6_Jam_dan_Bagian_Hari,datetime,5 Desember 2025 pukul 14:30,2025-12-05 14:30,pukul titik dua
+TID-153,C6_Jam_dan_Bagian_Hari,datetime,5 Desember 2025 jam 09.15,2025-12-05 09:15,jam titik
+TID-154,C6_Jam_dan_Bagian_Hari,datetime,5 Desember 2025 jam 09:15,2025-12-05 09:15,jam titik dua
+TID-155,C6_Jam_dan_Bagian_Hari,datetime,besok pukul 14.30,2026-12-26 14:30,relatif + pukul titik
+TID-156,C6_Jam_dan_Bagian_Hari,datetime,besok pukul 14:30,2026-12-26 14:30,relatif + pukul titik dua
+TID-157,C6_Jam_dan_Bagian_Hari,datetime,besok jam 08.00,2026-12-26 08:00,relatif + jam
+TID-158,C6_Jam_dan_Bagian_Hari,datetime,kemarin pukul 16.45,2026-12-24 16:45,kemarin + pukul
+TID-159,C6_Jam_dan_Bagian_Hari,datetime,hari ini pukul 13.00,2026-12-25 13:00,hari ini + pukul
+TID-160,C6_Jam_dan_Bagian_Hari,datetime,lusa pukul 09.00,2026-12-27 09:00,lusa + pukul
+TID-161,C6_Jam_dan_Bagian_Hari,datetime,besok jam 9 pagi,2026-12-26 09:00,bagian hari pagi
+TID-162,C6_Jam_dan_Bagian_Hari,datetime,besok jam 12 siang,2026-12-26 12:00,bagian hari siang
+TID-163,C6_Jam_dan_Bagian_Hari,datetime,besok jam 2 siang,2026-12-26 14:00,bagian hari siang
+TID-164,C6_Jam_dan_Bagian_Hari,datetime,besok jam 4 sore,2026-12-26 16:00,bagian hari sore
+TID-165,C6_Jam_dan_Bagian_Hari,datetime,besok jam 5 sore,2026-12-26 17:00,bagian hari sore
+TID-166,C6_Jam_dan_Bagian_Hari,datetime,besok jam 7 malam,2026-12-26 19:00,bagian hari malam
+TID-167,C6_Jam_dan_Bagian_Hari,datetime,besok jam 9 malam,2026-12-26 21:00,bagian hari malam
+TID-168,C6_Jam_dan_Bagian_Hari,datetime,kemarin jam 3 sore,2026-12-24 15:00,kemarin + sore
+TID-169,C6_Jam_dan_Bagian_Hari,datetime,kemarin jam 8 malam,2026-12-24 20:00,kemarin + malam
+TID-170,C6_Jam_dan_Bagian_Hari,datetime,5 Desember 2025 jam 2 siang,2025-12-05 14:00,tanggal + siang
+TID-171,C6_Jam_dan_Bagian_Hari,datetime,5 Desember 2025 jam 8 malam,2025-12-05 20:00,tanggal + malam
+TID-172,C6_Jam_dan_Bagian_Hari,datetime,besok jam setengah delapan pagi,2026-12-26 07:30,konvensi setengah
+TID-173,C6_Jam_dan_Bagian_Hari,datetime,besok jam setengah tujuh pagi,2026-12-26 06:30,konvensi setengah
+TID-174,C6_Jam_dan_Bagian_Hari,datetime,besok pukul setengah dua siang,2026-12-26 13:30,konvensi setengah
+TID-175,C6_Jam_dan_Bagian_Hari,datetime,besok jam setengah lima sore,2026-12-26 16:30,konvensi setengah
+TID-176,C6_Jam_dan_Bagian_Hari,datetime,besok jam setengah sembilan malam,2026-12-26 20:30,konvensi setengah
+TID-177,C6_Jam_dan_Bagian_Hari,datetime,besok jam setengah 8 pagi,2026-12-26 07:30,konvensi setengah angka
+TID-178,C6_Jam_dan_Bagian_Hari,datetime,besok jam setengah 4 sore,2026-12-26 15:30,konvensi setengah angka
+TID-179,C6_Jam_dan_Bagian_Hari,datetime,besok jam 8 lewat 15 pagi,2026-12-26 08:15,lewat menit
+TID-180,C6_Jam_dan_Bagian_Hari,datetime,besok jam 8 kurang 15 pagi,2026-12-26 07:45,kurang menit
+TID-181,C7_Zona_Waktu_ID,datetime,5 Desember 2025 pukul 14.30 WIB,2025-12-05 14:30,WIB pukul titik
+TID-182,C7_Zona_Waktu_ID,datetime,5 Desember 2025 pukul 14:30 WIB,2025-12-05 14:30,WIB pukul titik dua
+TID-183,C7_Zona_Waktu_ID,datetime,10 Januari 2026 09:00 WIB,2026-01-10 09:00,WIB tanpa pukul
+TID-184,C7_Zona_Waktu_ID,datetime,10 Januari 2026 09.00 WIB,2026-01-10 09:00,WIB titik tanpa pukul
+TID-185,C7_Zona_Waktu_ID,datetime,15 Maret 2026 pukul 08.15 WIB,2026-03-15 08:15,WIB
+TID-186,C7_Zona_Waktu_ID,datetime,20 Mei 2026 jam 19.30 WIB,2026-05-20 19:30,WIB jam
+TID-187,C7_Zona_Waktu_ID,datetime,"Senin, 12 Oktober 2026 pukul 13.00 WIB",2026-10-12 13:00,hari + WIB
+TID-188,C7_Zona_Waktu_ID,datetime,"Jumat, 5 Desember 2025 10:30 WIB",2025-12-05 10:30,hari + WIB
+TID-189,C7_Zona_Waktu_ID,datetime,2026-06-01 08:00 WIB,2026-06-01 08:00,ISO + WIB
+TID-190,C7_Zona_Waktu_ID,datetime,25/12/2025 15:00 WIB,2025-12-25 15:00,DMY + WIB
+TID-191,C7_Zona_Waktu_ID,datetime,5 Desember 2025 pukul 15.30 WITA,2025-12-05 15:30,WITA pukul titik
+TID-192,C7_Zona_Waktu_ID,datetime,5 Desember 2025 pukul 15:30 WITA,2025-12-05 15:30,WITA pukul titik dua
+TID-193,C7_Zona_Waktu_ID,datetime,10 Januari 2026 10:00 WITA,2026-01-10 10:00,WITA tanpa pukul
+TID-194,C7_Zona_Waktu_ID,datetime,10 Januari 2026 10.00 WITA,2026-01-10 10:00,WITA titik
+TID-195,C7_Zona_Waktu_ID,datetime,15 Maret 2026 pukul 09.15 WITA,2026-03-15 09:15,WITA
+TID-196,C7_Zona_Waktu_ID,datetime,20 Mei 2026 jam 20.30 WITA,2026-05-20 20:30,WITA jam
+TID-197,C7_Zona_Waktu_ID,datetime,"Senin, 12 Oktober 2026 pukul 14.00 WITA",2026-10-12 14:00,hari + WITA
+TID-198,C7_Zona_Waktu_ID,datetime,2026-06-01 09:00 WITA,2026-06-01 09:00,ISO + WITA
+TID-199,C7_Zona_Waktu_ID,datetime,25/12/2025 16:00 WITA,2025-12-25 16:00,DMY + WITA
+TID-200,C7_Zona_Waktu_ID,datetime,besok pukul 10.00 WITA,2026-12-26 10:00,relatif + WITA
+TID-201,C7_Zona_Waktu_ID,datetime,5 Desember 2025 pukul 16.30 WIT,2025-12-05 16:30,WIT pukul titik
+TID-202,C7_Zona_Waktu_ID,datetime,5 Desember 2025 pukul 16:30 WIT,2025-12-05 16:30,WIT pukul titik dua
+TID-203,C7_Zona_Waktu_ID,datetime,10 Januari 2026 11:00 WIT,2026-01-10 11:00,WIT tanpa pukul
+TID-204,C7_Zona_Waktu_ID,datetime,10 Januari 2026 11.00 WIT,2026-01-10 11:00,WIT titik
+TID-205,C7_Zona_Waktu_ID,datetime,15 Maret 2026 pukul 10.15 WIT,2026-03-15 10:15,WIT
+TID-206,C7_Zona_Waktu_ID,datetime,20 Mei 2026 jam 21.30 WIT,2026-05-20 21:30,WIT jam
+TID-207,C7_Zona_Waktu_ID,datetime,"Senin, 12 Oktober 2026 pukul 15.00 WIT",2026-10-12 15:00,hari + WIT
+TID-208,C7_Zona_Waktu_ID,datetime,2026-06-01 10:00 WIT,2026-06-01 10:00,ISO + WIT
+TID-209,C7_Zona_Waktu_ID,datetime,25/12/2025 17:00 WIT,2025-12-25 17:00,DMY + WIT
+TID-210,C7_Zona_Waktu_ID,datetime,besok pukul 11.00 WIB,2026-12-26 11:00,relatif + WIB
+TID-211,C8_Ragam_Percakapan_Chat,date,bsk,2026-12-26,singkatan besok
+TID-212,C8_Ragam_Percakapan_Chat,date,kmrn,2026-12-24,singkatan kemarin
+TID-213,C8_Ragam_Percakapan_Chat,date,hr ini,2026-12-25,singkatan hari ini
+TID-214,C8_Ragam_Percakapan_Chat,date,kmrn lusa,2026-12-23,singkatan kemarin lusa
+TID-215,C8_Ragam_Percakapan_Chat,date,2 hr lagi,2026-12-27,singkatan hari
+TID-216,C8_Ragam_Percakapan_Chat,date,3 hr lalu,2026-12-22,singkatan hari
+TID-217,C8_Ragam_Percakapan_Chat,date,2 mgg lagi,2027-01-08,singkatan minggu
+TID-218,C8_Ragam_Percakapan_Chat,date,1 mgg lalu,2026-12-18,singkatan minggu
+TID-219,C8_Ragam_Percakapan_Chat,date,2 bln lalu,2026-10-25,singkatan bulan
+TID-220,C8_Ragam_Percakapan_Chat,date,1 bln lagi,2027-01-25,singkatan bulan
+TID-221,C8_Ragam_Percakapan_Chat,date,1 thn lalu,2025-12-25,singkatan tahun
+TID-222,C8_Ragam_Percakapan_Chat,date,mgg depan,2027-01-01,singkatan minggu depan
+TID-223,C8_Ragam_Percakapan_Chat,date,bln depan,2027-01-25,singkatan bulan depan
+TID-224,C8_Ragam_Percakapan_Chat,date,tgl 5 des 2025,2025-12-05,chat tgl
+TID-225,C8_Ragam_Percakapan_Chat,date,tgl 17 agt 2026,2026-08-17,chat tgl
+TID-226,C8_Ragam_Percakapan_Chat,date,5 des 25,2025-12-05,tahun 2 digit
+TID-227,C8_Ragam_Percakapan_Chat,date,17 agt 26,2026-08-17,tahun 2 digit
+TID-228,C8_Ragam_Percakapan_Chat,datetime,bsk jam 10,2026-12-26 10:00,chat relatif + jam
+TID-229,C8_Ragam_Percakapan_Chat,datetime,bsk jam 14.30,2026-12-26 14:30,chat relatif + jam
+TID-230,C8_Ragam_Percakapan_Chat,datetime,bsk jam 2 siang,2026-12-26 14:00,chat siang
+TID-231,C8_Ragam_Percakapan_Chat,datetime,bsk jam 7 mlm,2026-12-26 19:00,chat mlm
+TID-232,C8_Ragam_Percakapan_Chat,datetime,bsk jam 9 pg,2026-12-26 09:00,chat pg
+TID-233,C8_Ragam_Percakapan_Chat,datetime,bsk jam 4 sr,2026-12-26 16:00,chat sr
+TID-234,C8_Ragam_Percakapan_Chat,datetime,kmrn jam 8 mlm,2026-12-24 20:00,chat kmrn mlm
+TID-235,C8_Ragam_Percakapan_Chat,datetime,besok jam 7 mlm,2026-12-26 19:00,campuran mlm
+TID-236,C8_Ragam_Percakapan_Chat,datetime,besok jam 9 pg,2026-12-26 09:00,campuran pg
+TID-237,C8_Ragam_Percakapan_Chat,datetime,besok jam 3 sr,2026-12-26 15:00,campuran sr
+TID-238,C8_Ragam_Percakapan_Chat,datetime,bsk stgh 8 pagi,2026-12-26 07:30,chat setengah
+TID-239,C8_Ragam_Percakapan_Chat,datetime,lusa jam 9 pagi,2026-12-27 09:00,lusa + pagi
+TID-240,C8_Ragam_Percakapan_Chat,datetime,tgl 5 des 2025 jam 14.30,2025-12-05 14:30,chat tgl + jam

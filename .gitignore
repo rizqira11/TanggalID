@@ -1,0 +1,7 @@
+node_modules/
+.venv/
+__pycache__/
+teks_lokal.csv
+hasil_berita_lokal.csv
+hasil_*.json
+.DS_Store
